@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
+data/
+models/*.keras
+models/*.h5
